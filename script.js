@@ -28,7 +28,7 @@ async function loadActivities() {
 
     try {
 
-        const response = await fetch("data/activities.json");
+        const response = await fetch("activities.json");
 
         if (!response.ok) {
             throw new Error("Unable to load activities.json");

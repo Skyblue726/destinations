@@ -1,0 +1,962 @@
+[
+  {
+    "state": "Alabama",
+    "activity": "Gulf Shores Beach Adventure",
+    "location": "Gulf Shores",
+    "date": "Saturday, January 10",
+    "time": "10:00 AM",
+    "description": "Enjoy white sand beaches, coastal attractions, and outdoor recreation."
+  },
+  {
+    "state": "Alabama",
+    "activity": "Birmingham Food Festival",
+    "location": "Birmingham",
+    "date": "Sunday, January 11",
+    "time": "12:00 PM",
+    "description": "Sample local cuisine, enjoy live entertainment, and meet community members."
+  },
+  {
+    "state": "Alaska",
+    "activity": "Glacier Hiking Tour",
+    "location": "Anchorage",
+    "date": "Saturday, January 17",
+    "time": "9:00 AM",
+    "description": "Explore scenic glaciers and breathtaking wilderness trails."
+  },
+  {
+    "state": "Alaska",
+    "activity": "Northern Lights Viewing Event",
+    "location": "Fairbanks",
+    "date": "Sunday, January 18",
+    "time": "8:00 PM",
+    "description": "Experience the beauty of the northern lights with fellow travelers."
+  },
+  {
+    "state": "Arizona",
+    "activity": "Grand Canyon Discovery",
+    "location": "Grand Canyon",
+    "date": "Saturday, January 24",
+    "time": "8:30 AM",
+    "description": "Visit one of the world's most famous natural wonders."
+  },
+  {
+    "state": "Arizona",
+    "activity": "Desert Sunset Photography Walk",
+    "location": "Scottsdale",
+    "date": "Sunday, January 25",
+    "time": "6:00 PM",
+    "description": "Capture stunning desert views and connect with fellow photography enthusiasts."
+  },
+  {
+    "state": "Arkansas",
+    "activity": "Hot Springs National Park Tour",
+    "location": "Hot Springs",
+    "date": "Saturday, February 7",
+    "time": "10:00 AM",
+    "description": "Explore scenic trails and historic bathhouses."
+  },
+  {
+    "state": "Arkansas",
+    "activity": "River Market Community Event",
+    "location": "Little Rock",
+    "date": "Sunday, February 8",
+    "time": "1:00 PM",
+    "description": "Enjoy local food, shopping, and community activities."
+  },
+  {
+    "state": "California",
+    "activity": "Golden Gate Experience",
+    "location": "San Francisco",
+    "date": "Saturday, February 14",
+    "time": "9:00 AM",
+    "description": "Visit iconic landmarks and waterfront attractions."
+  },
+  {
+    "state": "California",
+    "activity": "Hollywood Walking Tour",
+    "location": "Los Angeles",
+    "date": "Sunday, February 15",
+    "time": "11:00 AM",
+    "description": "Explore entertainment history, theaters, and famous landmarks."
+  },
+  {
+    "state": "Colorado",
+    "activity": "Rocky Mountain Hiking Adventure",
+    "location": "Estes Park",
+    "date": "Saturday, February 21",
+    "time": "8:00 AM",
+    "description": "Enjoy scenic mountain trails and breathtaking views."
+  },
+  {
+    "state": "Colorado",
+    "activity": "Downtown Denver Art Walk",
+    "location": "Denver",
+    "date": "Sunday, February 22",
+    "time": "2:00 PM",
+    "description": "Discover public art exhibits and local culture."
+  },
+  {
+    "state": "Connecticut",
+    "activity": "Mystic Seaport Exploration",
+    "location": "Mystic",
+    "date": "Saturday, March 7",
+    "time": "10:00 AM",
+    "description": "Explore maritime history and waterfront attractions."
+  },
+  {
+    "state": "Connecticut",
+    "activity": "Community Garden Festival",
+    "location": "Hartford",
+    "date": "Sunday, March 8",
+    "time": "1:00 PM",
+    "description": "Meet local residents and learn about sustainable gardening."
+  },
+  {
+    "state": "Delaware",
+    "activity": "Cape Henlopen Beach Adventure",
+    "location": "Lewes",
+    "date": "Saturday, March 14",
+    "time": "9:00 AM",
+    "description": "Enjoy hiking, biking, and scenic coastal views."
+  },
+  {
+    "state": "Delaware",
+    "activity": "Riverfront Community Concert",
+    "location": "Wilmington",
+    "date": "Sunday, March 15",
+    "time": "6:00 PM",
+    "description": "Listen to live music and connect with local residents."
+  },
+  {
+    "state": "Florida",
+    "activity": "South Beach Adventure",
+    "location": "Miami",
+    "date": "Saturday, March 21",
+    "time": "10:00 AM",
+    "description": "Explore beaches, shopping, and entertainment."
+  },
+  {
+    "state": "Florida",
+    "activity": "Everglades Airboat Tour",
+    "location": "Miami",
+    "date": "Sunday, March 22",
+    "time": "1:00 PM",
+    "description": "Experience wildlife and scenic waterways."
+  },
+  {
+    "state": "Georgia",
+    "activity": "Savannah Historic Walk",
+    "location": "Savannah",
+    "date": "Saturday, March 28",
+    "time": "9:30 AM",
+    "description": "Explore historic architecture and beautiful city squares."
+  },
+  {
+    "state": "Georgia",
+    "activity": "Atlanta Food Truck Festival",
+    "location": "Atlanta",
+    "date": "Sunday, March 29",
+    "time": "12:00 PM",
+    "description": "Enjoy local food vendors, entertainment, and community activities."
+  },
+  {
+    "state": "Hawaii",
+    "activity": "Waikiki Beach Escape",
+    "location": "Honolulu",
+    "date": "Saturday, April 11",
+    "time": "9:00 AM",
+    "description": "Enjoy surfing, beaches, and tropical scenery while meeting fellow travelers."
+  },
+  {
+    "state": "Hawaii",
+    "activity": "Diamond Head Hiking Adventure",
+    "location": "Honolulu",
+    "date": "Sunday, April 12",
+    "time": "8:00 AM",
+    "description": "Experience scenic island views on a guided hiking excursion."
+  },
+  {
+    "state": "Idaho",
+    "activity": "Shoshone Falls Visit",
+    "location": "Twin Falls",
+    "date": "Saturday, April 18",
+    "time": "10:00 AM",
+    "description": "Explore one of the largest waterfalls in the United States."
+  },
+  {
+    "state": "Idaho",
+    "activity": "Boise Community Bike Tour",
+    "location": "Boise",
+    "date": "Sunday, April 19",
+    "time": "11:00 AM",
+    "description": "Enjoy a guided bicycle ride through parks and local attractions."
+  },
+  {
+    "state": "Illinois",
+    "activity": "Chicago Riverwalk Experience",
+    "location": "Chicago",
+    "date": "Saturday, April 25",
+    "time": "10:30 AM",
+    "description": "Discover waterfront dining, entertainment, and city attractions."
+  },
+  {
+    "state": "Illinois",
+    "activity": "Millennium Park Art Walk",
+    "location": "Chicago",
+    "date": "Sunday, April 26",
+    "time": "1:00 PM",
+    "description": "Explore public art installations and popular city landmarks."
+  },
+  {
+    "state": "Indiana",
+    "activity": "Indianapolis Canal Walk",
+    "location": "Indianapolis",
+    "date": "Saturday, May 2",
+    "time": "9:00 AM",
+    "description": "Enjoy scenic walking paths and downtown attractions."
+  },
+  {
+    "state": "Indiana",
+    "activity": "Historic Speedway Tour",
+    "location": "Indianapolis",
+    "date": "Sunday, May 3",
+    "time": "11:00 AM",
+    "description": "Learn about racing history and explore famous exhibits."
+  },
+  {
+    "state": "Iowa",
+    "activity": "State Fair Community Showcase",
+    "location": "Des Moines",
+    "date": "Saturday, May 9",
+    "time": "10:00 AM",
+    "description": "Experience local traditions, exhibits, and entertainment."
+  },
+  {
+    "state": "Iowa",
+    "activity": "Downtown Farmers Market Tour",
+    "location": "Des Moines",
+    "date": "Sunday, May 10",
+    "time": "9:00 AM",
+    "description": "Meet local vendors and enjoy fresh regional products."
+  },
+  {
+    "state": "Kansas",
+    "activity": "Botanica Gardens Walk",
+    "location": "Wichita",
+    "date": "Saturday, May 16",
+    "time": "10:00 AM",
+    "description": "Explore scenic gardens and seasonal floral displays."
+  },
+  {
+    "state": "Kansas",
+    "activity": "Old Town Community Festival",
+    "location": "Wichita",
+    "date": "Sunday, May 17",
+    "time": "12:00 PM",
+    "description": "Enjoy local music, food vendors, and family activities."
+  },
+  {
+    "state": "Kentucky",
+    "activity": "Kentucky Horse Park Tour",
+    "location": "Lexington",
+    "date": "Saturday, May 23",
+    "time": "9:30 AM",
+    "description": "Experience equestrian history, demonstrations, and exhibits."
+  },
+  {
+    "state": "Kentucky",
+    "activity": "Bluegrass Music Night",
+    "location": "Louisville",
+    "date": "Sunday, May 24",
+    "time": "7:00 PM",
+    "description": "Connect with the local community through live music performances."
+  },
+  {
+    "state": "Louisiana",
+    "activity": "French Quarter Walking Tour",
+    "location": "New Orleans",
+    "date": "Saturday, June 6",
+    "time": "10:00 AM",
+    "description": "Explore historic streets, culture, and local attractions."
+  },
+  {
+    "state": "Louisiana",
+    "activity": "Jazz on the River",
+    "location": "New Orleans",
+    "date": "Sunday, June 7",
+    "time": "6:00 PM",
+    "description": "Enjoy live jazz performances along the waterfront."
+  },
+  {
+    "state": "Maine",
+    "activity": "Acadia National Park Adventure",
+    "location": "Bar Harbor",
+    "date": "Saturday, June 13",
+    "time": "8:00 AM",
+    "description": "Explore scenic coastlines and outdoor recreation opportunities."
+  },
+  {
+    "state": "Maine",
+    "activity": "Lobster Harbor Festival",
+    "location": "Portland",
+    "date": "Sunday, June 14",
+    "time": "12:00 PM",
+    "description": "Experience local seafood, crafts, and community entertainment."
+  },
+  {
+    "state": "Maryland",
+    "activity": "National Harbor Visit",
+    "location": "Oxon Hill",
+    "date": "Saturday, June 20",
+    "time": "11:00 AM",
+    "description": "Enjoy shopping, dining, and waterfront activities."
+  },
+  {
+    "state": "Maryland",
+    "activity": "Baltimore Inner Harbor Exploration",
+    "location": "Baltimore",
+    "date": "Sunday, June 21",
+    "time": "10:00 AM",
+    "description": "Discover museums, restaurants, and scenic harbor views."
+  },
+  {
+    "state": "Massachusetts",
+    "activity": "Freedom Trail Walking Tour",
+    "location": "Boston",
+    "date": "Saturday, July 11",
+    "time": "9:00 AM",
+    "description": "Walk through historic American landmarks and learn about the nation's founding."
+  },
+  {
+    "state": "Massachusetts",
+    "activity": "Boston Harbor Sunset Cruise",
+    "location": "Boston",
+    "date": "Sunday, July 12",
+    "time": "6:30 PM",
+    "description": "Enjoy scenic harbor views while meeting fellow travelers and residents."
+  },
+  {
+    "state": "Michigan",
+    "activity": "Mackinac Island Getaway",
+    "location": "Mackinac Island",
+    "date": "Saturday, July 18",
+    "time": "10:00 AM",
+    "description": "Explore a car-free island filled with history, shopping, and outdoor activities."
+  },
+  {
+    "state": "Michigan",
+    "activity": "Detroit Riverfront Festival",
+    "location": "Detroit",
+    "date": "Sunday, July 19",
+    "time": "1:00 PM",
+    "description": "Enjoy live entertainment, food vendors, and waterfront activities."
+  },
+  {
+    "state": "Minnesota",
+    "activity": "Mall of America Experience",
+    "location": "Bloomington",
+    "date": "Saturday, July 25",
+    "time": "11:00 AM",
+    "description": "Discover shopping, dining, and family-friendly attractions."
+  },
+  {
+    "state": "Minnesota",
+    "activity": "Lake Harriet Community Walk",
+    "location": "Minneapolis",
+    "date": "Sunday, July 26",
+    "time": "9:00 AM",
+    "description": "Enjoy lake views while connecting with outdoor enthusiasts."
+  },
+  {
+    "state": "Mississippi",
+    "activity": "Biloxi Beach Day",
+    "location": "Biloxi",
+    "date": "Saturday, August 1",
+    "time": "10:00 AM",
+    "description": "Relax on the Gulf Coast and enjoy local attractions."
+  },
+  {
+    "state": "Mississippi",
+    "activity": "Mississippi Blues Festival",
+    "location": "Clarksdale",
+    "date": "Sunday, August 2",
+    "time": "5:00 PM",
+    "description": "Experience authentic blues music and cultural heritage."
+  },
+  {
+    "state": "Missouri",
+    "activity": "Gateway Arch Visit",
+    "location": "St. Louis",
+    "date": "Saturday, August 8",
+    "time": "9:30 AM",
+    "description": "Visit one of America's most iconic landmarks and learn local history."
+  },
+  {
+    "state": "Missouri",
+    "activity": "Kansas City BBQ Festival",
+    "location": "Kansas City",
+    "date": "Sunday, August 9",
+    "time": "12:00 PM",
+    "description": "Sample famous barbecue, live music, and family entertainment."
+  },
+  {
+    "state": "Montana",
+    "activity": "Yellowstone Gateway Adventure",
+    "location": "Bozeman",
+    "date": "Saturday, August 15",
+    "time": "8:00 AM",
+    "description": "Experience wildlife viewing and scenic mountain landscapes."
+  },
+  {
+    "state": "Montana",
+    "activity": "Big Sky Outdoor Meetup",
+    "location": "Big Sky",
+    "date": "Sunday, August 16",
+    "time": "10:00 AM",
+    "description": "Connect with outdoor enthusiasts through hiking and recreation."
+  },
+  {
+    "state": "Nebraska",
+    "activity": "Henry Doorly Zoo Visit",
+    "location": "Omaha",
+    "date": "Saturday, August 22",
+    "time": "9:00 AM",
+    "description": "Visit one of the nation's highest-rated zoos and attractions."
+  },
+  {
+    "state": "Nebraska",
+    "activity": "Downtown Lincoln Arts Festival",
+    "location": "Lincoln",
+    "date": "Sunday, August 23",
+    "time": "1:00 PM",
+    "description": "Explore local art, food vendors, and community entertainment."
+  },
+  {
+    "state": "Nevada",
+    "activity": "Las Vegas Entertainment Experience",
+    "location": "Las Vegas",
+    "date": "Saturday, September 5",
+    "time": "7:00 PM",
+    "description": "Enjoy world-class attractions, entertainment, and nightlife."
+  },
+  {
+    "state": "Nevada",
+    "activity": "Red Rock Canyon Hike",
+    "location": "Las Vegas",
+    "date": "Sunday, September 6",
+    "time": "8:30 AM",
+    "description": "Explore scenic desert landscapes and outdoor recreation."
+  },
+  {
+    "state": "New Hampshire",
+    "activity": "White Mountains Scenic Tour",
+    "location": "North Conway",
+    "date": "Saturday, September 12",
+    "time": "9:00 AM",
+    "description": "Enjoy mountain views, local attractions, and outdoor adventures."
+  },
+  {
+    "state": "New Hampshire",
+    "activity": "Lakes Region Community Cruise",
+    "location": "Laconia",
+    "date": "Sunday, September 13",
+    "time": "11:00 AM",
+    "description": "Experience beautiful lakeside scenery and social activities."
+  },
+  {
+    "state": "New Jersey",
+    "activity": "Atlantic City Boardwalk Adventure",
+    "location": "Atlantic City",
+    "date": "Saturday, September 19",
+    "time": "10:00 AM",
+    "description": "Explore entertainment, shopping, and oceanfront attractions."
+  },
+  {
+    "state": "New Jersey",
+    "activity": "Princeton Historic Walking Tour",
+    "location": "Princeton",
+    "date": "Sunday, September 20",
+    "time": "1:00 PM",
+    "description": "Discover historic architecture, culture, and local history."
+  },
+  {
+    "state": "New Mexico",
+    "activity": "Balloon Fiesta Adventure",
+    "location": "Albuquerque",
+    "date": "Saturday, September 26",
+    "time": "8:00 AM",
+    "description": "Experience colorful hot air balloons and community festivities."
+  },
+  {
+    "state": "New Mexico",
+    "activity": "Old Town Cultural Walk",
+    "location": "Albuquerque",
+    "date": "Sunday, September 27",
+    "time": "11:00 AM",
+    "description": "Explore local culture, shopping, and historic landmarks."
+  },
+  {
+    "state": "New York",
+    "activity": "Central Park Walking Tour",
+    "location": "New York City",
+    "date": "Saturday, October 3",
+    "time": "10:00 AM",
+    "description": "Discover famous attractions and connect with fellow visitors."
+  },
+  {
+    "state": "New York",
+    "activity": "Brooklyn Food Festival",
+    "location": "Brooklyn",
+    "date": "Sunday, October 4",
+    "time": "1:00 PM",
+    "description": "Enjoy food vendors, entertainment, and local culture."
+  },
+  {
+    "state": "North Carolina",
+    "activity": "Blue Ridge Parkway Scenic Drive",
+    "location": "Asheville",
+    "date": "Saturday, October 10",
+    "time": "9:00 AM",
+    "description": "Experience mountain views, overlooks, and outdoor recreation."
+  },
+  {
+    "state": "North Carolina",
+    "activity": "Charlotte Community Festival",
+    "location": "Charlotte",
+    "date": "Sunday, October 11",
+    "time": "12:00 PM",
+    "description": "Enjoy food, music, and activities while meeting local residents."
+  },
+  {
+    "state": "North Dakota",
+    "activity": "Theodore Roosevelt National Park Tour",
+    "location": "Medora",
+    "date": "Saturday, October 17",
+    "time": "8:30 AM",
+    "description": "Explore rugged landscapes, wildlife, and scenic trails."
+  },
+  {
+    "state": "North Dakota",
+    "activity": "Downtown Fargo Arts Event",
+    "location": "Fargo",
+    "date": "Sunday, October 18",
+    "time": "1:00 PM",
+    "description": "Discover local artists, galleries, and cultural attractions."
+  },
+  {
+    "state": "Ohio",
+    "activity": "Rock and Roll Hall of Fame Visit",
+    "location": "Cleveland",
+    "date": "Saturday, October 24",
+    "time": "10:00 AM",
+    "description": "Celebrate music history through interactive exhibits."
+  },
+  {
+    "state": "Ohio",
+    "activity": "Columbus Food Truck Rally",
+    "location": "Columbus",
+    "date": "Sunday, October 25",
+    "time": "12:00 PM",
+    "description": "Sample local cuisine and enjoy live entertainment."
+  },
+  {
+    "state": "Oklahoma",
+    "activity": "Bricktown Canal Tour",
+    "location": "Oklahoma City",
+    "date": "Saturday, November 7",
+    "time": "10:30 AM",
+    "description": "Explore the canal district, restaurants, and shopping attractions."
+  },
+  {
+    "state": "Oklahoma",
+    "activity": "Tulsa Community Music Festival",
+    "location": "Tulsa",
+    "date": "Sunday, November 8",
+    "time": "5:00 PM",
+    "description": "Enjoy live entertainment and opportunities to meet new people."
+  },
+  {
+    "state": "Oregon",
+    "activity": "Crater Lake Adventure",
+    "location": "Crater Lake",
+    "date": "Saturday, November 14",
+    "time": "9:00 AM",
+    "description": "Experience the deepest lake in the United States and scenic landscapes."
+  },
+  {
+    "state": "Oregon",
+    "activity": "Portland Saturday Market Tour",
+    "location": "Portland",
+    "date": "Sunday, November 15",
+    "time": "11:00 AM",
+    "description": "Explore crafts, food vendors, and local artists."
+  },
+  {
+    "state": "Pennsylvania",
+    "activity": "Liberty Bell Historical Tour",
+    "location": "Philadelphia",
+    "date": "Saturday, November 21",
+    "time": "9:00 AM",
+    "description": "Visit important American landmarks and historical sites."
+  },
+  {
+    "state": "Pennsylvania",
+    "activity": "Pittsburgh Riverfront Festival",
+    "location": "Pittsburgh",
+    "date": "Sunday, November 22",
+    "time": "1:00 PM",
+    "description": "Enjoy food, music, and entertainment along the riverfront."
+  },
+  {
+    "state": "Rhode Island",
+    "activity": "Newport Mansions Tour",
+    "location": "Newport",
+    "date": "Saturday, December 5",
+    "time": "10:00 AM",
+    "description": "Explore historic coastal estates and beautiful architecture."
+  },
+  {
+    "state": "Rhode Island",
+    "activity": "WaterFire Community Gathering",
+    "location": "Providence",
+    "date": "Sunday, December 6",
+    "time": "6:00 PM",
+    "description": "Experience art, culture, and community engagement downtown."
+  },
+  {
+    "state": "South Carolina",
+    "activity": "Charleston Harbor Tour",
+    "location": "Charleston",
+    "date": "Saturday, December 12",
+    "time": "10:00 AM",
+    "description": "Discover waterfront scenery, local history, and community attractions."
+  },
+  {
+    "state": "South Carolina",
+    "activity": "Myrtle Beach Boardwalk Adventure",
+    "location": "Myrtle Beach",
+    "date": "Sunday, December 13",
+    "time": "1:00 PM",
+    "description": "Enjoy ocean views, entertainment, and social activities."
+  },
+  {
+    "state": "New Mexico",
+    "activity": "Balloon Fiesta Adventure",
+    "location": "Albuquerque",
+    "date": "Saturday, September 26",
+    "time": "8:00 AM",
+    "description": "Experience colorful hot air balloons and community festivities."
+  },
+  {
+    "state": "New Mexico",
+    "activity": "Old Town Cultural Walk",
+    "location": "Albuquerque",
+    "date": "Sunday, September 27",
+    "time": "11:00 AM",
+    "description": "Explore local culture, shopping, and historic landmarks."
+  },
+  {
+    "state": "New York",
+    "activity": "Central Park Walking Tour",
+    "location": "New York City",
+    "date": "Saturday, October 3",
+    "time": "10:00 AM",
+    "description": "Discover famous attractions and connect with fellow visitors."
+  },
+  {
+    "state": "New York",
+    "activity": "Brooklyn Food Festival",
+    "location": "Brooklyn",
+    "date": "Sunday, October 4",
+    "time": "1:00 PM",
+    "description": "Enjoy food vendors, entertainment, and local culture."
+  },
+  {
+    "state": "North Carolina",
+    "activity": "Blue Ridge Parkway Scenic Drive",
+    "location": "Asheville",
+    "date": "Saturday, October 10",
+    "time": "9:00 AM",
+    "description": "Experience mountain views, overlooks, and outdoor recreation."
+  },
+  {
+    "state": "North Carolina",
+    "activity": "Charlotte Community Festival",
+    "location": "Charlotte",
+    "date": "Sunday, October 11",
+    "time": "12:00 PM",
+    "description": "Enjoy food, music, and activities while meeting local residents."
+  },
+  {
+    "state": "North Dakota",
+    "activity": "Theodore Roosevelt National Park Tour",
+    "location": "Medora",
+    "date": "Saturday, October 17",
+    "time": "8:30 AM",
+    "description": "Explore rugged landscapes, wildlife, and scenic trails."
+  },
+  {
+    "state": "North Dakota",
+    "activity": "Downtown Fargo Arts Event",
+    "location": "Fargo",
+    "date": "Sunday, October 18",
+    "time": "1:00 PM",
+    "description": "Discover local artists, galleries, and cultural attractions."
+  },
+  {
+    "state": "Ohio",
+    "activity": "Rock and Roll Hall of Fame Visit",
+    "location": "Cleveland",
+    "date": "Saturday, October 24",
+    "time": "10:00 AM",
+    "description": "Celebrate music history through interactive exhibits."
+  },
+  {
+    "state": "Ohio",
+    "activity": "Columbus Food Truck Rally",
+    "location": "Columbus",
+    "date": "Sunday, October 25",
+    "time": "12:00 PM",
+    "description": "Sample local cuisine and enjoy live entertainment."
+  },
+  {
+    "state": "Oklahoma",
+    "activity": "Bricktown Canal Tour",
+    "location": "Oklahoma City",
+    "date": "Saturday, November 7",
+    "time": "10:30 AM",
+    "description": "Explore the canal district, restaurants, and shopping attractions."
+  },
+  {
+    "state": "Oklahoma",
+    "activity": "Tulsa Community Music Festival",
+    "location": "Tulsa",
+    "date": "Sunday, November 8",
+    "time": "5:00 PM",
+    "description": "Enjoy live entertainment and opportunities to meet new people."
+  },
+  {
+    "state": "Oregon",
+    "activity": "Crater Lake Adventure",
+    "location": "Crater Lake",
+    "date": "Saturday, November 14",
+    "time": "9:00 AM",
+    "description": "Experience the deepest lake in the United States and scenic landscapes."
+  },
+  {
+    "state": "Oregon",
+    "activity": "Portland Saturday Market Tour",
+    "location": "Portland",
+    "date": "Sunday, November 15",
+    "time": "11:00 AM",
+    "description": "Explore crafts, food vendors, and local artists."
+  },
+  {
+    "state": "Pennsylvania",
+    "activity": "Liberty Bell Historical Tour",
+    "location": "Philadelphia",
+    "date": "Saturday, November 21",
+    "time": "9:00 AM",
+    "description": "Visit important American landmarks and historical sites."
+  },
+  {
+    "state": "Pennsylvania",
+    "activity": "Pittsburgh Riverfront Festival",
+    "location": "Pittsburgh",
+    "date": "Sunday, November 22",
+    "time": "1:00 PM",
+    "description": "Enjoy food, music, and entertainment along the riverfront."
+  },
+  {
+    "state": "Rhode Island",
+    "activity": "Newport Mansions Tour",
+    "location": "Newport",
+    "date": "Saturday, December 5",
+    "time": "10:00 AM",
+    "description": "Explore historic coastal estates and beautiful architecture."
+  },
+  {
+    "state": "Rhode Island",
+    "activity": "WaterFire Community Gathering",
+    "location": "Providence",
+    "date": "Sunday, December 6",
+    "time": "6:00 PM",
+    "description": "Experience art, culture, and community engagement downtown."
+  },
+  {
+    "state": "South Carolina",
+    "activity": "Charleston Harbor Tour",
+    "location": "Charleston",
+    "date": "Saturday, December 12",
+    "time": "10:00 AM",
+    "description": "Discover waterfront scenery, local history, and community attractions."
+  },
+  {
+    "state": "South Carolina",
+    "activity": "Myrtle Beach Boardwalk Adventure",
+    "location": "Myrtle Beach",
+    "date": "Sunday, December 13",
+    "time": "1:00 PM",
+    "description": "Enjoy ocean views, entertainment, and social activities."
+  },
+  {
+    "state": "South Dakota",
+    "activity": "Mount Rushmore Visit",
+    "location": "Keystone",
+    "date": "Saturday, January 9",
+    "time": "10:00 AM",
+    "description": "Explore one of America's most famous monuments and scenic attractions."
+  },
+  {
+    "state": "South Dakota",
+    "activity": "Badlands National Park Adventure",
+    "location": "Interior",
+    "date": "Sunday, January 10",
+    "time": "9:00 AM",
+    "description": "Experience unique rock formations, wildlife, and hiking trails."
+  },
+  {
+    "state": "Tennessee",
+    "activity": "Music Row Experience",
+    "location": "Nashville",
+    "date": "Saturday, January 16",
+    "time": "7:00 PM",
+    "description": "Explore live music venues and Nashville entertainment."
+  },
+  {
+    "state": "Tennessee",
+    "activity": "Smoky Mountain Hiking Adventure",
+    "location": "Gatlinburg",
+    "date": "Sunday, January 17",
+    "time": "8:00 AM",
+    "description": "Enjoy scenic mountain trails and outdoor recreation opportunities."
+  },
+  {
+    "state": "Texas",
+    "activity": "River Walk Tour",
+    "location": "San Antonio",
+    "date": "Saturday, January 23",
+    "time": "10:00 AM",
+    "description": "Experience dining, entertainment, and culture along the historic River Walk."
+  },
+  {
+    "state": "Texas",
+    "activity": "Austin Food and Music Festival",
+    "location": "Austin",
+    "date": "Sunday, January 24",
+    "time": "12:00 PM",
+    "description": "Enjoy local food, live music, and community entertainment."
+  },
+  {
+    "state": "Utah",
+    "activity": "Zion National Park Adventure",
+    "location": "Springdale",
+    "date": "Saturday, February 6",
+    "time": "8:30 AM",
+    "description": "Explore breathtaking canyon landscapes and scenic hiking trails."
+  },
+  {
+    "state": "Utah",
+    "activity": "Salt Lake City Community Walk",
+    "location": "Salt Lake City",
+    "date": "Sunday, February 7",
+    "time": "10:00 AM",
+    "description": "Discover local attractions while meeting fellow visitors and residents."
+  },
+  {
+    "state": "Vermont",
+    "activity": "Stowe Mountain Adventure",
+    "location": "Stowe",
+    "date": "Saturday, February 13",
+    "time": "9:00 AM",
+    "description": "Enjoy outdoor recreation, scenic views, and mountain activities."
+  },
+  {
+    "state": "Vermont",
+    "activity": "Burlington Waterfront Festival",
+    "location": "Burlington",
+    "date": "Sunday, February 14",
+    "time": "1:00 PM",
+    "description": "Experience local culture, food vendors, and community entertainment."
+  },
+  {
+    "state": "Virginia",
+    "activity": "Colonial Williamsburg Experience",
+    "location": "Williamsburg",
+    "date": "Saturday, February 20",
+    "time": "10:00 AM",
+    "description": "Step into living American history through interactive exhibits and tours."
+  },
+  {
+    "state": "Virginia",
+    "activity": "Virginia Beach Boardwalk Adventure",
+    "location": "Virginia Beach",
+    "date": "Sunday, February 21",
+    "time": "11:00 AM",
+    "description": "Enjoy oceanfront attractions, entertainment, and social activities."
+  },
+  {
+    "state": "Washington",
+    "activity": "Space Needle Experience",
+    "location": "Seattle",
+    "date": "Saturday, March 6",
+    "time": "10:00 AM",
+    "description": "Enjoy panoramic city views and nearby attractions."
+  },
+  {
+    "state": "Washington",
+    "activity": "Pike Place Market Exploration",
+    "location": "Seattle",
+    "date": "Sunday, March 7",
+    "time": "11:00 AM",
+    "description": "Experience local food, shopping, and cultural attractions."
+  },
+  {
+    "state": "West Virginia",
+    "activity": "New River Gorge Adventure",
+    "location": "Fayetteville",
+    "date": "Saturday, March 13",
+    "time": "9:00 AM",
+    "description": "Experience hiking, rafting, and scenic overlooks."
+  },
+  {
+    "state": "West Virginia",
+    "activity": "Charleston Community Arts Festival",
+    "location": "Charleston",
+    "date": "Sunday, March 14",
+    "time": "12:00 PM",
+    "description": "Enjoy local art, music, food, and community activities."
+  },
+  {
+    "state": "Wisconsin",
+    "activity": "Wisconsin Dells Waterpark Experience",
+    "location": "Wisconsin Dells",
+    "date": "Saturday, March 20",
+    "time": "10:00 AM",
+    "description": "Enjoy family-friendly attractions, entertainment, and recreation."
+  },
+  {
+    "state": "Wisconsin",
+    "activity": "Milwaukee Lakefront Festival",
+    "location": "Milwaukee",
+    "date": "Sunday, March 21",
+    "time": "1:00 PM",
+    "description": "Experience waterfront activities, food vendors, and live music."
+  },
+  {
+    "state": "Wyoming",
+    "activity": "Grand Teton National Park Adventure",
+    "location": "Jackson",
+    "date": "Saturday, March 27",
+    "time": "8:00 AM",
+    "description": "Explore mountains, lakes, wildlife, and scenic landscapes."
+  },
+  {
+    "state": "Wyoming",
+    "activity": "Jackson Community Wildlife Tour",
+    "location": "Jackson",
+    "date": "Sunday, March 28",
+    "time": "10:00 AM",
+    "description": "Discover local wildlife and connect with outdoor enthusiasts."
+  }
+]
